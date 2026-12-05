@@ -7,7 +7,7 @@ Aqui ficam só os pacotes para baixar. O pacote **não traz o jogo**, nem chave,
 ter o jogo e ter feito a sua própria cópia (`exefs` e `romfs`).
 
 ## Baixar
-Vá em **[Releases](../../releases/latest)** e baixe o `Ocarina-Engine-entregaN.zip` mais novo.
+Vá em **[Releases](../../releases)** e baixe o `Ocarina-Engine-entregaN.zip` mais novo.
 
 ## Do que você precisa
 - Windows 10 ou 11, 64 bits.
