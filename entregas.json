@@ -1,0 +1,54 @@
+[
+ {
+  "tag_name": "entrega-5",
+  "draft": false,
+  "published_at": "2026-12-06T00:01:17Z",
+  "assets": [
+   {
+    "name": "Ocarina-Engine-entrega5.zip",
+    "size": 19443366,
+    "digest": "sha256:5853f4473ee1b9fa4d76739e6f700f85ff4ad51af277dae915cced565324cb89",
+    "browser_download_url": "https://github.com/Samuel25z/ocarina-engine-downloads/releases/download/entrega-5/Ocarina-Engine-entrega5.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "entrega-4",
+  "draft": false,
+  "published_at": "2026-12-05T23:45:11Z",
+  "assets": [
+   {
+    "name": "Ocarina-Engine-entrega4.zip",
+    "size": 19437013,
+    "digest": "sha256:99f72201659c6226c29903197d0f7ead1093dfc17a1eb7e2dd775c56ab65eb97",
+    "browser_download_url": "https://github.com/Samuel25z/ocarina-engine-downloads/releases/download/entrega-4/Ocarina-Engine-entrega4.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "entrega-3",
+  "draft": false,
+  "published_at": "2026-12-05T15:09:28Z",
+  "assets": [
+   {
+    "name": "Ocarina-Engine-entrega3.zip",
+    "size": 19322237,
+    "digest": "sha256:61870548da7235971c247d484a5c4bc8f78a6df012f34df29207e06682dc7f7f",
+    "browser_download_url": "https://github.com/Samuel25z/ocarina-engine-downloads/releases/download/entrega-3/Ocarina-Engine-entrega3.zip"
+   }
+  ]
+ },
+ {
+  "tag_name": "entrega-2",
+  "draft": false,
+  "published_at": "2026-12-05T02:33:09Z",
+  "assets": [
+   {
+    "name": "Ocarina-Engine-entrega2.zip",
+    "size": 14391943,
+    "digest": "sha256:94aaba5312eaba1137cbdbbcacfceddb7b724e13a509dc4f20c1f833e3fe1391",
+    "browser_download_url": "https://github.com/Samuel25z/ocarina-engine-downloads/releases/download/entrega-2/Ocarina-Engine-entrega2.zip"
+   }
+  ]
+ }
+]
