@@ -1,5 +1,18 @@
 [
  {
+  "tag_name": "entrega-6",
+  "draft": false,
+  "published_at": "2026-12-06T00:26:39Z",
+  "assets": [
+   {
+    "name": "Ocarina-Engine-entrega6.zip",
+    "size": 19422353,
+    "digest": "sha256:6fe3dabace23e87bba882a74c761aed16bb1b944be6bcea346790d8fa7d074ea",
+    "browser_download_url": "https://github.com/Samuel25z/ocarina-engine-downloads/releases/download/entrega-6/Ocarina-Engine-entrega6.zip"
+   }
+  ]
+ },
+ {
   "tag_name": "entrega-5",
   "draft": false,
   "published_at": "2026-12-06T00:01:17Z",
